@@ -1,9 +1,9 @@
 ---
-title: "The best tools for customizing your Chrome home page"
+title: "The 5 Best Chrome New Tab Extensions in 2026"
 seoTitle: "The Best Tools For Customizing Your Chrome Home Page"
 datePublished: 2026-10-29T07:25:24.394Z
 cuid: cmvt7xzcl000502mqg5v826o4
-slug: the-best-tools-for-customizing-your-chrome-home-page
+slug: the-5-best-chrome-new-tab-extensions-in-2026
 tags: chrome-extension, homepage, customization, browser-extension, fornya, homepageextention
 
 ---
