@@ -5,7 +5,8 @@ seoDescription: "Learn to structure API errors using an `ApiError` class for con
 datePublished: 2025-08-03T06:53:08.812Z
 cuid: cmdvbrgi4000002jlci0g1wck
 slug: best-way-to-structure-your-api-errors
-cover: https://cloudmate-test.s3.us-east-1.amazonaws.com/uploads/covers/67aede0738c0c4fff22f37b2/102dff26-7cc1-40e5-b4fe-494b8f6d78cf.png
+cover: https://cdn.hashnode.com/uploads/covers/67aede0738c0c4fff22f37b2/a5d35540-c417-4111-b28f-69943ecadefe.png
+ogImage: https://cdn.hashnode.com/uploads/og-images/67aede0738c0c4fff22f37b2/a410fa80-1a6a-4064-8aad-492770f1a7c0.png
 tags: javascript, nodejs, error-handling, backend, apis, architecture, rest-api, oops
 
 ---
