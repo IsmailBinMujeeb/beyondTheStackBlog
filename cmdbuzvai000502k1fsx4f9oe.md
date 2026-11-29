@@ -6,7 +6,7 @@ datePublished: 2025-07-20T15:56:10.410Z
 cuid: cmdbuzvai000502k1fsx4f9oe
 slug: top-10-template-engines
 cover: https://cdn.hashnode.com/uploads/covers/67aede0738c0c4fff22f37b2/424c655f-7de6-4b13-80de-0ea5e022c2d8.png
-ogImage: https://cdn.hashnode.com/res/hashnode/image/upload/v1753026900777/3d3c56d6-69b5-466a-ab8e-48e1845b8d75.png
+ogImage: https://cdn.hashnode.com/uploads/og-images/67aede0738c0c4fff22f37b2/93105167-3780-4098-a2f7-616fbbdd9304.png
 tags: mustache, ejs, jade, laravel, handlebars, pug, eta, thymeleaf, jinja2, jinja, blade, template-engine, jinja-python, zare, nunjucks
 
 ---
