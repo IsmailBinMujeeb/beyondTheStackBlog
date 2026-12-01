@@ -128,4 +128,4 @@ The launch of System 1 models like Jev marks a key shift in how we build AI-nati
 
 Jev demonstrates that we can decouple intelligence from text generation. When your system design requires immediate decisions, dynamic routing, label categorization, or priority scoring, using a generative LLM is an unnecessary compromise.
 
-By adding a fast, type-safe decision layer to the stack, developers can build architectures that are significantly faster, cheaper, and inherently reliable—treating AI not just as a conversational chatbot, but as precise, functional software logic.
+By adding a fast, type-safe decision layer to the stack, developers can build architectures that are significantly faster, cheaper, and inherently reliable treating AI not just as a conversational chatbot, but as precise, functional software logic.
