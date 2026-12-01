@@ -38,8 +38,6 @@ To eliminate configuration drift, software development adopted containerization.
 
 Containers solved environment inconsistencies, but they introduced a brand new operational problem: management overhead.
 
----
-
 ## The Orchestration Crisis
 
 Deploying containerized applications across multiple servers quickly gets complicated. If you host three physical machines and run six containers on each, you suddenly have 18 distinct environments to monitor.
@@ -74,8 +72,6 @@ The Control Plane manages the global state of the cluster, makes scheduling deci
 - **Controller Manager:** Runs background controller processes that continuously compare the current state of the cluster against the desired state stored in etcd, executing changes whenever differences occur.
 - **Cloud Controller Manager (Optional):** Interfaces directly with underlying cloud providers (such as AWS or DigitalOcean) to provision infrastructure resources like managed load balancers or persistent storage volumes dynamically.
 
----
-
 ### Worker Nodes (The Execution Layer)
 
 Worker nodes are the physical or virtual machines that actually run application workloads. Each node contains three vital components:
@@ -89,8 +85,6 @@ Worker nodes are the physical or virtual machines that actually run application 
 ### Understanding Pods
 
 In Kubernetes, you rarely deploy raw containers directly. Instead, workloads are wrapped in **Pods**. A Pod is the smallest deployable unit in Kubernetes, serving as a wrapper around one or more tightly coupled containers that share network ports and storage resources.
-
----
 
 ## How Kubernetes Works: Declarative State Management
 
@@ -128,8 +122,6 @@ If an application crashes due to internal errors or host node failures, Kubernet
 During traffic surges, server load increases. Kubernetes detects resource strain and scales out workloads by deploying additional Pod instances across available nodes to handle the incoming requests.
 
 Conversely, when traffic subsides, Kubernetes automatically terminates excess Pods. This scales down resource usage to cut cloud compute costs without requiring human oversight.
-
----
 
 ## Summary
 
